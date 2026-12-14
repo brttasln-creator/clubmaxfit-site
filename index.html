@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Club Maxfit Ağrı</title>
+<meta name="claude:search" content="Bir spor salonunun tek sayfalık web sitesi: salonun farkını, imkanlarını, kadın, erkek ve karma seans saatlerini, grup derslerini, antrenörlerini ve iletişim bilgilerini anlatıyor. Koyu bir giriş bandında dağ manzaralı, yüksek tavanlı bir salon çizimi, kırmızı vurgu rengi ve haftalık saat çizelgesi var. Fitness kulübü tanıtım sitesi, landing page.">
+<meta name="description" content="Club Maxfit, 9 yıldır Ağrı'da. Postür analizi, Tanita ölçümü, antrenman ve beslenme desteği, sauna, SkiErg ve Diesel ekipmanla kişiye özel antrenman. Ücretsiz deneme seansı için WhatsApp'tan yazın.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,600;112,700;112,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1114);--alt:light-dark(#f3f1ee,#171a1f);--ink:light-dark(#16181d,#eceae6);--mute:light-dark(#585d66,#a3a7ae);
+--line:light-dark(#dedad4,#2a2e35);--dark:#16181d;--dark2:#1f232a;--red:#e8432a;--redink:light-dark(#c4301a,#ff6a4f);--card:light-dark(#ffffff,#1b1e24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-stretch:112%;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:800;max-width:20ch}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute);max-width:62ch;margin-top:16px}
+.alt{background:var(--alt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;font-size:16px}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{background:#cf3820}
+.btn.ghost{border-color:currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--dark);color:#fff;border-bottom:1px solid #2a2e35}
+.nav{display:flex;align-items:center;gap:20px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);min-height:64px}
+.logo{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+.logo b{color:var(--red)}
+.links{display:flex;gap:18px;margin-left:auto;flex-wrap:nowrap;overflow-x:auto;font-size:15px}
+.links a{text-decoration:none;color:#c9ccd2;white-space:nowrap;padding:10px 0}
+.links a:hover{color:#fff}
+.nav .btn{min-height:42px;padding:0 16px;font-size:15px;flex:none}
+@media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{background:var(--dark);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-weight:800}
+.hero .lead{color:#c9ccd2}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px;border-top:1px solid #343944;padding-top:22px}
+.figs strong{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1}
+.figs span{font-size:14px;color:#a3a7ae}
+.art{border-radius:20px;overflow:hidden;background:#0c0e11}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.art{order:-1}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* difference */
+.diff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.diff div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.diff svg{width:40px;height:40px;margin-bottom:14px;color:var(--red)}
+.diff p{color:var(--mute);margin-top:8px;font-size:15.5px}
+@media(max-width:860px){.diff{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.diff{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;position:relative}
+.steps li{list-style:none;padding:0 18px 0 0;position:relative}
+.steps li::before{content:"";display:block;width:18px;height:18px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px color-mix(in srgb,var(--red) 22%,transparent);margin-bottom:22px}
+.steps li::after{content:"";position:absolute;top:8px;left:24px;right:0;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps p{color:var(--mute);margin-top:8px;font-size:15.5px}
+.steps{padding:0;margin-bottom:0}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:26px}.steps li{padding-left:40px}.steps li::before{position:absolute;left:0;top:2px}.steps li::after{left:8px;top:30px;bottom:-26px;right:auto;width:2px;height:auto}}
+
+/* facilities */
+.fac{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:40px;align-items:start}
+.flist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}
+.flist div{border-top:2px solid var(--ink);padding-top:12px}
+.flist p{color:var(--mute);font-size:15px;margin-top:6px}
+.tag{display:inline-block;background:var(--red);color:#fff;font-size:12.5px;font-weight:600;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:3px;font-family:Inter,sans-serif}
+.tanita{background:var(--dark);color:#fff;border-radius:20px;padding:26px}
+.tanita h3{font-size:22px}
+.tanita p{color:#c9ccd2;font-size:15px;margin-top:8px}
+.meas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+.meas span{background:var(--dark2);border-radius:12px;padding:12px 14px;font-weight:600;font-size:15px}
+@media(max-width:860px){.fac{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.flist{grid-template-columns:minmax(0,1fr)}}
+
+/* hours */
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px;font-size:15px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px}
+.k{background:#2f8f7a}.w{background:var(--red)}.m{background:#2b5fb8}
+.tl{margin-top:22px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row.today{background:color-mix(in srgb,var(--red) 7%,transparent)}
+.day{font-weight:600}
+.day small{display:block;color:var(--redink);font-weight:600;font-size:12.5px}
+.track{position:relative;height:40px;background:var(--alt);border-radius:8px}
+.seg{position:absolute;top:0;bottom:0;border-radius:6px;color:#fff;font-size:12.5px;font-weight:600;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;padding:0 4px}
+.axis{position:relative;height:22px;margin-left:124px;font-size:12.5px;color:var(--mute)}
+.axis span{position:absolute;transform:translateX(-50%)}
+.hlist{display:none}
+@media(max-width:700px){.tl,.axis{display:none}.hlist{display:grid;gap:12px;margin-top:20px}
+.hlist div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.hlist b{display:block;margin-bottom:6px}.hlist p{font-size:15px;display:flex;align-items:center;gap:8px}.hlist p i{width:10px;height:10px;border-radius:3px;flex:none}}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+
+/* classes */
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:36px}
+.week div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;min-height:150px}
+.week b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:17px;margin-bottom:10px}
+.week p{font-size:14.5px;line-height:1.35;margin-bottom:10px}
+.week p span{display:block;color:var(--redink);font-weight:600;font-size:13px}
+@media(max-width:980px){.week{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* PT */
+.pt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pt ol{padding:0;margin:24px 0 0;display:grid;gap:14px}
+.pt li{list-style:none;padding-left:34px;position:relative;font-size:16px}
+.pt li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:6px;background:var(--red)}
+.case{background:var(--dark);color:#fff;border-radius:20px;padding:28px}
+.case h3{font-size:22px}
+.case p{color:#c9ccd2;margin-top:10px;font-size:15.5px}
+.bars{margin-top:22px;display:grid;gap:10px}
+.bars div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;align-items:center;font-size:14px;color:#c9ccd2}
+.bars span{display:block;height:34px;border-radius:8px;background:#3a3f49;color:#fff;font-weight:700;font-family:Archivo,sans-serif;font-stretch:112%;font-size:17px;display:flex;align-items:center;padding-left:12px}
+.bars .after{background:var(--red)}
+@media(max-width:860px){.pt{grid-template-columns:minmax(0,1fr)}}
+
+/* trainers */
+.team{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:36px}
+.team div{text-align:center}
+.av{aspect-ratio:1;border-radius:18px;background:var(--dark);color:#fff;display:grid;place-items:center;font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:clamp(28px,3vw,40px);margin-bottom:10px;position:relative;overflow:hidden}
+.av::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--red)}
+.team .as .av{background:var(--dark2)}
+.team .as .av::after{background:#5b616c}
+.team b{display:block}
+.team small{color:var(--mute);font-size:14px}
+@media(max-width:860px){.team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* faq */
+.faq{margin-top:32px;display:grid;gap:10px;max-width:880px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+summary{cursor:pointer;font-weight:600;min-height:56px;display:flex;align-items:center;list-style:none;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:24px;color:var(--redink);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:var(--mute)}
+
+/* contact */
+.contact{background:var(--red);color:#fff}
+.contact .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact h2{max-width:16ch}
+.contact .lead{color:#ffe9e4}
+.contact .btn.white{background:#fff;color:var(--dark)}
+.cards{display:grid;gap:12px}
+.cards a,.cards div{display:block;background:rgba(0,0,0,.16);border-radius:16px;padding:16px 18px;text-decoration:none}
+.cards small{display:block;color:#ffe0d9;font-size:13.5px}
+.cards b{font-size:18px}
+@media(max-width:860px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--dark);color:#a3a7ae;font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="nav" aria-label="Ana menü">
+    <a class="logo" href="#top">CLUB <b>MAXFIT</b></a>
+    <div class="links">
+      <a href="#fark">Farkımız</a>
+      <a href="#imkanlar">İmkanlar</a>
+      <a href="#saatler">Seans saatleri</a>
+      <a href="#dersler">Grup dersleri</a>
+      <a href="#antrenorler">Antrenörler</a>
+      <a href="#iletisim">İletişim</a>
+    </div>
+    <a class="btn red" href="https://wa.me/905303453304?text=Merhaba%2C%20%C3%BCcretsiz%20deneme%20seans%C4%B1%20almak%20istiyorum.">Ücretsiz deneme</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero band">
+  <div class="in">
+    <div>
+      <h1>Ağrı'da fiyatla değil, hizmetle seçilen salon</h1>
+      <p class="lead">9 yıldır Ağrı'dayız. Postür analizinden Tanita ölçümüne, antrenman ve beslenme desteğinden uygulamadaki videolu programlara kadar her üyemizi işine, yaşam tarzına ve haftada kaç gün gelebildiğine göre yönlendiriyoruz.</p>
+      <div class="cta">
+        <a class="btn red" href="https://wa.me/905303453304?text=Merhaba%2C%20%C3%BCcretsiz%20deneme%20seans%C4%B1%20almak%20istiyorum.">WhatsApp'tan deneme seansı al</a>
+        <a class="btn ghost" href="#saatler">Seans saatleri</a>
+      </div>
+      <div class="figs">
+        <div><strong>9 yıl</strong><span>Ağrı'da hizmet</span></div>
+        <div><strong>6</strong><span>antrenör</span></div>
+        <div><strong>4,8</strong><span>Google puanı</span></div>
+        <div><strong>1 seans</strong><span>ücretsiz deneme</span></div>
+      </div>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 640 520" role="img" aria-label="Yüksek tavanlı salon: büyük pencereden Ağrı Dağı görünüyor, tavanda havalandırma kanalı, önde SkiErg, halter sehpası ve dambıl rafı">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a7a"/><stop offset="1" stop-color="#f08a5d"/></linearGradient>
+          <linearGradient id="snow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d4e6"/></linearGradient>
+          <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23272f"/><stop offset="1" stop-color="#121418"/></linearGradient>
+          <linearGradient id="duct" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8c939e"/><stop offset="1" stop-color="#4a505a"/></linearGradient>
+          <clipPath id="win"><rect x="70" y="120" width="500" height="250" rx="6"/></clipPath>
+        </defs>
+        <rect width="640" height="520" fill="#1a1d23"/>
+        <rect x="0" y="0" width="640" height="40" fill="#14161b"/>
+        <!-- ceiling duct -->
+        <rect x="20" y="58" width="600" height="30" rx="15" fill="url(#duct)"/>
+        <g fill="#2a2e35"><circle cx="110" cy="73" r="8"/><circle cx="250" cy="73" r="8"/><circle cx="390" cy="73" r="8"/><circle cx="530" cy="73" r="8"/></g>
+        <g stroke="#3a3f49" stroke-width="3"><line x1="140" y1="0" x2="140" y2="58"/><line x1="500" y1="0" x2="500" y2="58"/></g>
+        <!-- window -->
+        <g clip-path="url(#win)">
+          <rect x="70" y="120" width="500" height="250" fill="url(#sky)"/>
+          <circle cx="470" cy="300" r="34" fill="#ffd2a1" opacity=".85"/>
+          <path d="M70 370 L70 330 Q160 300 240 312 L330 230 Q352 212 372 228 L470 310 Q520 300 570 318 L570 370Z" fill="#5a6f92"/>
+          <path d="M330 230 Q352 212 372 228 L404 254 Q388 250 380 262 Q366 248 356 262 Q344 250 334 262 Q326 250 310 252Z" fill="url(#snow)"/>
+          <path d="M170 336 L214 300 Q224 292 234 300 L266 326Z" fill="#6c80a2"/>
+          <path d="M214 300 Q224 292 234 300 L244 308 Q232 306 224 312 Q218 304 206 308Z" fill="#e8eef7"/>
+          <path d="M70 370 L70 352 Q200 330 330 344 Q450 334 570 350 L570 370Z" fill="#3c4a63"/>
+        </g>
+        <rect x="70" y="120" width="500" height="250" rx="6" fill="none" stroke="#2c3038" stroke-width="10"/>
+        <g stroke="#2c3038" stroke-width="8"><line x1="237" y1="120" x2="237" y2="370"/><line x1="403" y1="120" x2="403" y2="370"/></g>
+        <text x="320" y="112" text-anchor="middle" fill="#6b717c" font-family="Archivo,sans-serif" font-weight="700" font-size="13">Ağrı Dağı</text>
+        <!-- floor -->
+        <rect x="0" y="370" width="640" height="150" fill="url(#floor)"/>
+        <path d="M0 370 L640 370" stroke="#e8432a" stroke-width="4"/>
+        <!-- light on floor -->
+        <path d="M120 372 L520 372 L600 520 L40 520Z" fill="#f08a5d" opacity=".07"/>
+        <!-- SkiErg -->
+        <g>
+          <ellipse cx="128" cy="482" rx="44" ry="8" fill="#0b0c0f"/>
+          <rect x="96" y="466" width="64" height="14" rx="4" fill="#2f343d"/>
+          <rect x="120" y="248" width="18" height="222" rx="5" fill="#3a3f49"/>
+          <rect x="120" y="248" width="6" height="222" fill="#4d535e"/>
+          <rect x="112" y="250" width="34" height="34" rx="8" fill="#e8432a"/>
+          <path d="M116 284 Q102 330 104 360" stroke="#9aa1ab" stroke-width="2" fill="none"/>
+          <path d="M142 284 Q156 330 154 360" stroke="#9aa1ab" stroke-width="2" fill="none"/>
+          <rect x="96" y="358" width="14" height="28" rx="5" fill="#1d2026"/>
+          <rect x="148" y="358" width="14" height="28" rx="5" fill="#1d2026"/>
+          <text x="129" y="243" text-anchor="middle" fill="#c9ccd2" font-family="Inter,sans-serif" font-size="13" font-weight="600">SkiErg</text>
+        </g>
+        <!-- squat rack with barbell -->
+        <g>
+          <ellipse cx="350" cy="492" rx="120" ry="10" fill="#0b0c0f"/>
+          <rect x="262" y="300" width="14" height="190" fill="#3a3f49"/>
+          <rect x="424" y="300" width="14" height="190" fill="#3a3f49"/>
+          <rect x="262" y="300" width="5" height="190" fill="#4d535e"/>
+          <rect x="424" y="300" width="5" height="190" fill="#4d535e"/>
+          <rect x="250" y="300" width="200" height="10" fill="#2f343d"/>
+          <rect x="232" y="384" width="236" height="6" rx="3" fill="#b9bfc8"/>
+          <rect x="236" y="356" width="18" height="62" rx="4" fill="#e8432a"/>
+          <rect x="254" y="364" width="10" height="46" rx="3" fill="#1d2026"/>
+          <rect x="446" y="356" width="18" height="62" rx="4" fill="#e8432a"/>
+          <rect x="436" y="364" width="10" height="46" rx="3" fill="#1d2026"/>
+          <text x="350" y="292" text-anchor="middle" fill="#c9ccd2" font-family="Inter,sans-serif" font-size="13" font-weight="600">Diesel Fitness</text>
+        </g>
+        <!-- dumbbell rack -->
+        <g>
+          <ellipse cx="560" cy="492" rx="64" ry="8" fill="#0b0c0f"/>
+          <path d="M506 486 L520 420 L604 420 L612 486" fill="#2f343d"/>
+          <rect x="514" y="416" width="96" height="8" rx="3" fill="#3a3f49"/>
+          <rect x="510" y="448" width="104" height="7" rx="3" fill="#3a3f49"/>
+          <g fill="#0f1114"><rect x="520" y="400" width="12" height="18" rx="3"/><rect x="544" y="400" width="12" height="18" rx="3"/><rect x="568" y="398" width="14" height="20" rx="3"/><rect x="592" y="398" width="14" height="20" rx="3"/>
+          <rect x="516" y="430" width="14" height="20" rx="3"/><rect x="542" y="430" width="14" height="20" rx="3"/><rect x="568" y="428" width="16" height="22" rx="3"/><rect x="594" y="428" width="16" height="22" rx="3"/></g>
+        </g>
+        <!-- airflow hint -->
+        <g stroke="#9fb6d6" stroke-width="2" fill="none" opacity=".35" stroke-linecap="round"><path d="M250 92 q10 10 0 20 q-10 10 0 20"/><path d="M390 92 q10 10 0 20 q-10 10 0 20"/></g>
+        <text x="604" y="110" text-anchor="end" fill="#6b717c" font-family="Inter,sans-serif" font-size="12.5">yüksek tavan, havalandırma</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="fark">
+  <div class="in">
+    <h2>Üyelik fiyatında değil, aldığın hizmette fark var</h2>
+    <p class="lead">Salona gelen herkes aynı programı almaz. Ölçüyoruz, analiz ediyoruz, sonra sana uygun planla takip ediyoruz.</p>
+    <div class="diff" id="diff"></div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in">
+    <h2>İlk günden programın hazır</h2>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="band" id="imkanlar">
+  <div class="in">
+    <h2>Ağrı'da bu imkanlar bir arada sadece burada</h2>
+    <div class="fac">
+      <div class="flist" id="flist"></div>
+      <div class="tanita">
+        <h3>Tanita vücut analizi</h3>
+        <p>Sadece kiloya değil, vücudunun neyden oluştuğuna bakıyoruz. Ölçümler sabah saatlerinde yapılıyor, 3 ay ve üzeri üyeliklerde ölçüm hakkı üyeliğe dahil.</p>
+        <div class="meas">
+          <span>Kilo</span><span>Yağ oranı</span><span>Kas kütlesi</span><span>Vücut suyu</span><span>Kemik mineral</span><span>Bazal metabolizma</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="saatler">
+  <div class="in">
+    <h2>Haftanın her günü açığız</h2>
+    <p class="lead">Kadın ve erkek seansları ayrı saatlerde. Sabah seansları karma ve Ağrı'da sabah 06:30'da açılan tek salon biziz.</p>
+    <div class="legend"><span><i class="k"></i>Sabah (karma)</span><span><i class="w"></i>Kadın</span><span><i class="m"></i>Erkek</span></div>
+    <div class="tl" id="tl"></div>
+    <div class="axis" id="axis"></div>
+    <div class="hlist" id="hlist"></div>
+    <p class="note">Saatler değişebilir. Gelmeden önce teyit etmek için resepsiyonu arayabilir ya da WhatsApp'tan yazabilirsin: 0530 345 33 04.</p>
+  </div>
+</section>
+
+<section class="band" id="dersler">
+  <div class="in">
+    <h2>Grup dersleri üyeliğe dahil</h2>
+    <p class="lead">Hit Cardio, Spin Bike, Step Aerobik, Zumba ve Pilates. Derslerin çoğunda karın çalışması da var.</p>
+    <div class="week" id="week"></div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in pt">
+    <div>
+      <h2>Birebir antrenörle çalışmak</h2>
+      <p class="lead">Özel derste hedefe giden yol baştan planlanır ve her adımı ölçülür. Polis ve askerlik parkuruna hazırlık için çeviklik, hız ve denge çalışmaları da yapılabiliyor.</p>
+      <ol>
+        <li>Fiziksel testlerle eksikler belirlenir.</li>
+        <li>Sana özel, fazlara ayrılmış bir antrenman programı hazırlanır.</li>
+        <li>Yağ ve kas oranın Tanita ile düzenli takip edilir.</li>
+        <li>Gerekirse kan tahliline göre beslenmede alman gereken makro ve mikro besinler hesaplanır.</li>
+      </ol>
+    </div>
+    <div class="case">
+      <h3>3 ayda 83 kilodan 76 kiloya</h3>
+      <p>49 yaşındaki üyemiz Berat Hoca ile 3 ay birebir çalıştı. Yağ oranı düştü, kas oranı arttı, core bölgesi güçlendi ve pelvik tilt düzeldi.</p>
+      <div class="bars">
+        <div>Başlangıç<span style="width:100%">83 kg</span></div>
+        <div>3 ay sonra<span class="after" style="width:91.6%">76 kg</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="antrenorler">
+  <div class="in">
+    <h2>Antrenörlerimiz</h2>
+    <p class="lead">6 antrenörümüzün hepsiyle birebir çalışabilirsin. Kadın üyelerimiz için kadın antrenörlerimiz de var.</p>
+    <div class="team" id="team"></div>
+  </div>
+</section>
+
+<section class="band alt" id="sss">
+  <div class="in">
+    <h2>Sık sorulanlar</h2>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<section class="band contact" id="iletisim">
+  <div class="in">
+    <div>
+      <h2>İlk seansın bizden, gel salonu gör</h2>
+      <p class="lead">WhatsApp'tan yaz, sana uygun saati birlikte ayarlayalım. Deneme seansından sonra karar vermek senin elinde.</p>
+      <div class="cta"><a class="btn white" href="https://wa.me/905303453304?text=Merhaba%2C%20%C3%BCcretsiz%20deneme%20seans%C4%B1%20almak%20istiyorum.">WhatsApp'tan yaz</a></div>
+    </div>
+    <div class="cards">
+      <a href="https://wa.me/905303453304"><small>WhatsApp ve resepsiyon</small><b>0530 345 33 04</b></a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Club%20Maxfit%20A%C4%9Fr%C4%B1"><small>Adres</small><b>Lena Hastanesi yakını, Ağrı</b></a>
+      <a href="https://www.instagram.com/clubmaxfit/"><small>Instagram</small><b>@clubmaxfit</b></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="in">
+    <span>© Club Maxfit, Ağrı</span>
+    <span>Kayıt için 15 yaşından büyük olmak yeterli, belge istenmez.</span>
+    <a href="#top">Başa dön</a>
+  </div>
+</footer>
+
+<script>
+{
+const ic={
+ posture:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="20" cy="7" r="4"/><path d="M20 12v14M20 26l-6 10M20 26l6 10M11 17h18"/><path d="M6 4v32" stroke-dasharray="2 4"/></svg>',
+ scale:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="9" width="30" height="24" rx="6"/><path d="M13 17a7 7 0 0 1 14 0"/><path d="M20 17l3-3"/></svg>',
+ plan:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="8" y="5" width="24" height="30" rx="4"/><path d="M14 14h12M14 20h12M14 26h7"/></svg>',
+ food:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 12c-6-4-13 0-12 9 1 8 6 14 12 12 6 2 11-4 12-12 1-9-6-13-12-9z"/><path d="M20 12c0-4 2-6 5-7"/></svg>',
+ app:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="11" y="3" width="18" height="34" rx="4"/><path d="M18 16l6 4-6 4z" fill="currentColor"/><path d="M17 32h6"/></svg>',
+ sauna:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M13 8c-3 3 3 5 0 8M20 6c-3 3 3 5 0 8M27 8c-3 3 3 5 0 8"/><path d="M5 24h30M8 24v10M32 24v10M5 30h30"/></svg>'
+};
+const diff=[
+ ['posture','Postür analizi','Duruşundaki dengesizlikleri baştan görüyoruz, programı buna göre kuruyoruz.'],
+ ['scale','Tanita ölçümü','Yağ, kas ve su oranını ölçüyor, ilerlemeni rakamla takip ediyoruz.'],
+ ['plan','Sana göre yönlendirme','İşin, yaşam tarzın ve haftada kaç gün gelebildiğin programını belirler.'],
+ ['food','Antrenman ve beslenme desteği','Tecrübeli hocalarımız sporcu beslenmesi üzerinden destek veriyor.'],
+ ['app','Uygulamada ölçü ve videolu program','Ölçülerin ve antrenman programın telefonunda, hareketler videolu.'],
+ ['sauna','Sauna','Her pazar seans saatlerinde sauna açık.']
+];
+document.getElementById('diff').innerHTML=diff.map(d=>`<div>${ic[d[0]]}<h3>${d[1]}</h3><p>${d[2]}</p></div>`).join('');
+
+const steps=[
+ ['Ücretsiz deneme seansı','WhatsApp’tan yaz, uygun saatte gel, salonu ve hocaları tanı.'],
+ ['Ölçüm ve analiz','Tanita ölçümü ve postür analiziyle başlangıç noktanı belirliyoruz.'],
+ ['Sana özel başlangıç programı','Hedefine, işine ve haftalık programına göre antrenörün planını hazırlar.'],
+ ['Düzenli takip','Ölçülerin ve videolu programın uygulamada, gelişimin düzenli kontrol edilir.']
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<li><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('');
+
+const fac=[
+ ['SkiErg','Kayak hareketiyle tüm vücut kondisyonu.','Ağrı’da tek'],
+ ['StairMaster','Merdiven simülatörüyle bacak ve kardiyo.',''],
+ ['Diesel Fitness ekipman','Tüm aletler A kalite, düzenli bakımlı ve temiz.',''],
+ ['Yüksek tavan ve havalandırma','Ferah ve havası temiz bir salon.','Ağrı’da tek'],
+ ['Sauna','Her pazar seans saatlerinde açık.',''],
+ ['Soyunma odası, duş, dolap','Antrenman öncesi ve sonrası rahat.',''],
+ ['FIT BAR','Latte, americano ve diğer içecekler.',''],
+ ['Anlaşmalı fizyoterapist','Ağrı ve sakatlık sonrası için üyelere indirimli destek.','']
+];
+document.getElementById('flist').innerHTML=fac.map(f=>`<div><h3>${f[0]}${f[2]?`<span class="tag">${f[2]}</span>`:''}</h3><p>${f[1]}</p></div>`).join('');
+
+const D=['Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar'];
+const A=[['06:30','09:45'],['10:00','13:45'],['14:00','22:45']], B=[['06:30','10:45'],['14:00','20:30'],['20:45','23:30']];
+const hrs=[A,B,A,B,A,[['06:30','10:45'],['11:00','17:45'],['18:00','22:00']],[null,['11:00','15:45'],['16:00','20:30']]];
+const cls=['k','w','m'], nm=['Sabah','Kadın','Erkek'];
+const t2h=t=>{const [h,m]=t.split(':').map(Number);return h+m/60}, S=6, E=24, pct=t=>(t2h(t)-S)/(E-S)*100;
+const today=(new Date().getDay()+6)%7;
+document.getElementById('tl').innerHTML=hrs.map((day,i)=>`<div class="row${i===today?' today':''}"><div class="day">${D[i]}${i===today?'<small>Bugün</small>':''}</div><div class="track">${day.map((s,j)=>s?`<div class="seg ${cls[j]}" style="left:${pct(s[0])}%;width:${pct(s[1])-pct(s[0])}%" title="${nm[j]} ${s[0]}–${s[1]}">${s[0]}–${s[1]}</div>`:'').join('')}</div></div>`).join('');
+document.getElementById('axis').innerHTML=[6,9,12,15,18,21,24].map(h=>`<span style="left:${(h-S)/(E-S)*100}%">${String(h%24).padStart(2,'0')}:00</span>`).join('');
+document.getElementById('hlist').innerHTML=hrs.map((day,i)=>`<div><b>${D[i]}${i===today?' · bugün':''}</b>${day.map((s,j)=>s?`<p><i class="${cls[j]}"></i>${nm[j]}: ${s[0]}–${s[1]}</p>`:'').join('')}${day[0]?'':'<p>Pazar sabah seansı yok</p>'}</div>`).join('');
+
+const wk=[
+ [['11:00','Hit Cardio']],
+ [['17:00','Spin Bike'],['18:00','Step Aerobik']],
+ [['12:00','Pilates']],
+ [['17:00','Step Aerobik'],['18:00','Zumba'],['19:00','Pilates']],
+ [['11:00','Spin Bike']],
+ [['13:00','Step Aerobik'],['14:00','Spin Bike'],['16:00','Pilates']],
+ [['12:30','Hit Cardio'],['14:00','Zumba']]
+];
+document.getElementById('week').innerHTML=wk.map((d,i)=>`<div${i===today?' style="border-color:var(--red)"':''}><b>${D[i]}</b>${d.map(c=>`<p><span>${c[0]}</span>${c[1]}</p>`).join('')}</div>`).join('');
+
+const team=[['Berat','Baş antrenör',1],['Rojat','Baş antrenör',1],['Öznur','Baş antrenör',1],['Güler','Yardımcı antrenör',0],['Perihan','Yardımcı antrenör',0],['Seyid','Yardımcı antrenör',0]];
+document.getElementById('team').innerHTML=team.map(t=>`<div class="${t[2]?'':'as'}"><div class="av">${t[0][0]}</div><b>${t[0]} Hoca</b><small>${t[1]}</small></div>`).join('');
+
+const faq=[
+ ['Deneme seansı ücretli mi?','Hayır. 1 seans ücretsiz deneme yapabilir, sonra kayıt olup olmayacağına karar verebilirsin.'],
+ ['Kayıt için ne gerekiyor?','15 yaşından büyük olman ve spor yapmaya elverişli olduğunu belirtmen yeterli. Kimlik ya da başka bir belge istenmiyor.'],
+ ['Grup dersleri ayrıca ücretli mi?','Hayır. Hit Cardio, Spin Bike, Step Aerobik, Zumba ve Pilates dahil bütün grup dersleri üyeliğe dahil.'],
+ ['Öğrenci indirimi var mı?','Evet, 1 aylık ve 3 aylık paketlerde öğrenci indirimi var. Ayrıntıları salonda ya da WhatsApp’tan konuşabiliriz.'],
+ ['Nasıl ödeme yapabilirim?','Nakit ya da kredi kartıyla. Kredi kartına 6 aya kadar taksit yapılabiliyor.'],
+ ['Üyeliğimi dondurabilir miyim?','3 ay ve üzeri üyeliklerde dondurma hakkı var: 3 aylıkta 7, 4 aylıkta 10, 6 aylıkta 15, 9 aylıkta 25, yıllıkta 30 gün.'],
+ ['Diyetisyeniniz var mı?','Anlaşmalı diyetisyenimiz yok, ama hocalarımız sporcu beslenmesi üzerinden beslenme desteği veriyor.'],
+ ['Salon yoğun mu?','Genelde değil. Akşam mesai sonrası biraz yoğunlaşıyor, daha sakin antrenman için gündüz saatlerini öneriyoruz.']
+];
+document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
